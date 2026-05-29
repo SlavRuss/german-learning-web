@@ -1,0 +1,288 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+    background: linear-gradient(135deg, #f5f7fa 0%, #e9ecef 100%);
+    min-height: 100vh;
+}
+
+body.dark-mode {
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+    color: #e0e0e0;
+}
+
+body.dark-mode .level-selector,
+body.dark-mode header,
+body.dark-mode .lesson-card {
+    background: #2d2d44;
+    color: #e0e0e0;
+}
+
+body.dark-mode .level-btn {
+    background: #1a1a2e;
+    color: #e0e0e0;
+    border-color: #444;
+}
+
+body.dark-mode .level-btn.active {
+    background: #3498db;
+    color: white;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+header {
+    background: white;
+    border-radius: 20px;
+    padding: 1rem 1.5rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo h1 {
+    color: #2c3e50;
+    font-size: 1.3rem;
+}
+
+body.dark-mode .logo h1 {
+    color: #ffffff;
+}
+
+.stats {
+    display: flex;
+    gap: 1rem;
+}
+
+.stat-badge {
+    background: #ecf0f1;
+    padding: 0.3rem 0.8rem;
+    border-radius: 20px;
+    font-size: 0.9rem;
+}
+
+body.dark-mode .stat-badge {
+    background: #1a1a2e;
+    color: #e0e0e0;
+}
+
+.level-selector {
+    background: white;
+    border-radius: 16px;
+    padding: 1rem;
+    margin-bottom: 1.5rem;
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.level-btn {
+    padding: 0.6rem 1.5rem;
+    border-radius: 30px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+    border: 2px solid #3498db;
+    background: white;
+    color: #3498db;
+}
+
+.level-btn.active {
+    background: #3498db;
+    color: white;
+}
+
+.level-btn:hover:not(.active) {
+    background: #e3f2fd;
+}
+
+.lessons-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.lessons-header h2 {
+    color: #2c3e50;
+}
+
+body.dark-mode .lessons-header h2 {
+    color: #ffffff;
+}
+
+.progress-info {
+    color: #7f8c8d;
+    font-size: 0.9rem;
+}
+
+.lessons-grid {
+    display: grid;
+    grid-template-columns: repeat(10, 1fr);
+    gap: 0.8rem;
+    margin-bottom: 2rem;
+}
+
+.lesson-card {
+    background: white;
+    border-radius: 12px;
+    padding: 0.8rem 0.3rem;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.2s;
+    border: 2px solid #e0e0e0;
+    position: relative;
+}
+
+.lesson-card:hover:not(.locked):not(.generating) {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.lesson-card.completed {
+    background: #27ae60;
+    border-color: #1e8449;
+    color: white;
+}
+
+.lesson-card.current {
+    background: #e91e63;
+    border-color: #c2185b;
+    color: white;
+}
+
+.lesson-card.locked {
+    opacity: 0.5;
+    cursor: not-allowed;
+    background: #f5f5f5;
+}
+
+.lesson-card.available {
+    background: #3498db;
+    border-color: #2980b9;
+    color: white;
+}
+
+.lesson-card.generating {
+    background: #f39c12;
+    border-color: #e67e22;
+    color: white;
+    cursor: wait;
+}
+
+.lesson-number {
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+.lesson-status {
+    font-size: 0.7rem;
+    margin-top: 0.2rem;
+}
+
+.badge {
+    position: absolute;
+    top: -6px;
+    right: -6px;
+    background: #ff9800;
+    color: white;
+    border-radius: 20px;
+    padding: 0.15rem 0.4rem;
+    font-size: 0.65rem;
+}
+
+.btn {
+    padding: 0.8rem 1.5rem;
+    border-radius: 10px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s;
+    border: none;
+    margin: 0.5rem;
+}
+
+.btn-primary {
+    background: #3498db;
+    color: white;
+}
+
+.btn-primary:hover {
+    background: #2980b9;
+}
+
+.btn-secondary {
+    background: #95a5a6;
+    color: white;
+}
+
+.btn-secondary:hover {
+    background: #7f8c8d;
+}
+
+.loading {
+    text-align: center;
+    padding: 2rem;
+    color: #7f8c8d;
+}
+
+.loading-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.7);
+    z-index: 2000;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.loading-overlay.active {
+    display: flex;
+}
+
+.loading-spinner {
+    width: 50px;
+    height: 50px;
+    border: 4px solid #fff;
+    border-top-color: #3498db;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin-bottom: 1rem;
+}
+
+.loading-text {
+    color: white;
+    font-size: 1rem;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 1rem;
+    }
+    .lessons-grid {
+        grid-template-columns: repeat(5, 1fr);
+        gap: 0.5rem;
+    }
+    .lesson-number {
+        font-size: 0.9rem;
+    }
+}

@@ -1,0 +1,34 @@
+{
+  "poems": [
+    {
+      "title": "Der Erlkönig - Johann Wolfgang von Goethe",
+      "text": "Wer reitet so spät durch Nacht und Wind?\nEs ist der Vater mit seinem Kind;\nEr hat den Knaben wohl in dem Arm,\nEr fasst ihn sicher, er hält ihn warm.",
+      "translation": "Лесной царь\nКто скачет, кто мчится под хладною мглой?\nЕздок запоздалый, с ним сын молодой.\nК отцу, весь издрогнув, малютка приник;\nОбняв, его держит и греет старик."
+    },
+    {
+      "title": "Heidenröslein - Johann Wolfgang von Goethe",
+      "text": "Sah ein Knab ein Röslein stehn,\nRöslein auf der Heiden,\nWar so jung und morgenschön,\nLief er schnell, es nah zu sehn,\nSah's mit vielen Freuden.",
+      "translation": "Дикая розочка\nВидел мальчик розу в поле,\nРозу в чистом поле,\nТак прекрасна и юна,\nБыстро к ней бежал она,\nПолон сладкой воли."
+    },
+    {
+      "title": "Die Lorelei - Heinrich Heine",
+      "text": "Ich weiß nicht, was soll es bedeuten,\nDass ich so traurig bin;\nEin Märchen aus alten Zeiten,\nDas kommt mir nicht aus dem Sinn.",
+      "translation": "Лорелея\nНе знаю, что значит такое,\nЧто скорбью я смущен;\nДавно не дает покоя\nМне сказка старых времен."
+    },
+    {
+      "title": "O Tannenbaum (Народная песня)",
+      "text": "O Tannenbaum, o Tannenbaum,\nWie grün sind deine Blätter!\nDu grünst nicht nur zur Sommerzeit,\nNein, auch im Winter, wenn es schneit.",
+      "translation": "О ёлочка, о ёлочка,\nКак зелены твои иголки!\nТы зелена не только летом,\nНо и зимой, когда идет снег."
+    },
+    {
+      "title": "Stille Nacht, heilige Nacht (Рождественская песня)",
+      "text": "Stille Nacht, heilige Nacht!\nAlles schläft, einsam wacht\nNur das traute, heilige Paar.\nHolder Knabe im lockigen Haar,\nSchlaf in himmlischer Ruh!",
+      "translation": "Тихая ночь, святая ночь!\nВсе спят, одиноко бодрствует\nТолько святое, благословенное семейство.\nПрелестное дитя с вьющимися волосами,\nСпи в небесном покое!"
+    },
+    {
+      "title": "Ich liebe dich - Johann Wolfgang von Goethe",
+      "text": "Ich liebe dich, so wie du mich,\nAm Abend und am Morgen,\nNoch war kein Tag, da du und ich\nNicht teilten unsre Sorgen.",
+      "translation": "Я люблю тебя\nЯ люблю тебя, как ты меня,\nИ вечером, и утром.\nЕще не было дня, когда бы мы с тобой\nНе делили наши печали."
+    }
+  ]
+}

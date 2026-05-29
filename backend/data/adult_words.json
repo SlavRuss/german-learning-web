@@ -1,0 +1,74 @@
+{
+  "words": [
+    {
+      "german": "Scheiße",
+      "transcription": "[шайсе]",
+      "translation": "дерьмо",
+      "russianAnalog": "бля, твою мать, ёб твою",
+      "example": "Das ist mir Scheißegal! (Мне насрать!)"
+    },
+    {
+      "german": "Arschloch",
+      "transcription": "[аршлох]",
+      "translation": "мудак, козёл",
+      "russianAnalog": "мудила, уёбок",
+      "example": "Du benimmst dich wie ein Arschloch! (Ты ведёшь себя как мудак!)"
+    },
+    {
+      "german": "Verpiss dich",
+      "transcription": "[ферпис дих]",
+      "translation": "отвали, проваливай",
+      "russianAnalog": "пошёл нахуй, съебись",
+      "example": "Verpiss dich von meinem Grundstück! (Проваливай с моего участка!)"
+    },
+    {
+      "german": "Leck mich",
+      "transcription": "[лек мих]",
+      "translation": "отъебись",
+      "russianAnalog": "пошёл нахуй, отвали",
+      "example": "Leck mich, ich habe keine Lust! (Отъебись, у меня нет желания!)"
+    },
+    {
+      "german": "Halt die Fresse",
+      "transcription": "[хальт ди фрессе]",
+      "translation": "заткнись",
+      "russianAnalog": "заебал, завали ебало",
+      "example": "Halt endlich die Fresse! (Да заткнись ты уже!)"
+    },
+    {
+      "german": "Wichser",
+      "transcription": "[виксер]",
+      "translation": "дрочер, мудила",
+      "russianAnalog": "уёбок, дебил",
+      "example": "Du bist so ein Wichser! (Ты такой мудила!)"
+    },
+    {
+      "german": "Fick dich",
+      "transcription": "[фик дих]",
+      "translation": "пошёл нахуй",
+      "russianAnalog": "ебись туды-сюды",
+      "example": "Fick dich, Alter! (Пошёл нахуй, приятель!)"
+    },
+    {
+      "german": "Verdammt",
+      "transcription": "[фердамт]",
+      "translation": "проклятие, чёрт",
+      "russianAnalog": "блядь, ёбаный в рот",
+      "example": "Verdammte Scheiße! (Ёбаное дерьмо!)"
+    },
+    {
+      "german": "Hurensohn",
+      "transcription": "[хурензон]",
+      "translation": "сукин сын",
+      "russianAnalog": "хуесос, петух",
+      "example": "Du Hurensohn! (Ты сукин сын!)"
+    },
+    {
+      "german": "Miststück",
+      "transcription": "[мистштюк]",
+      "translation": "сука, дрянь",
+      "russianAnalog": "блядина",
+      "example": "Dieses Miststück hat mich betrogen! (Эта сука меня обманула!)"
+    }
+  ]
+}

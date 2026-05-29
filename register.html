@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Регистрация - Deutscher Freund</title>
+    <link rel="stylesheet" href="/css/register.css">
+</head>
+<body>
+    <div class="register-container">
+        <div class="logo">
+            <h1>🇩🇪 Deutscher Freund</h1>
+            <p>Создайте аккаунт для начала обучения</p>
+        </div>
+        
+        <div id="errorMessage" class="error-message"></div>
+        <div id="successMessage" class="success-message"></div>
+        
+        <form id="registerForm">
+            <div class="form-group">
+                <label>Имя пользователя</label>
+                <input type="text" id="username" placeholder="Введите имя (минимум 2 символа)" required>
+            </div>
+            
+            <div class="form-group">
+                <label>Email</label>
+                <input type="email" id="email" placeholder="example@mail.com" required>
+            </div>
+            
+            <div class="form-group">
+                <label>Пароль</label>
+                <input type="password" id="password" placeholder="Минимум 6 символов" required>
+            </div>
+            
+            <button type="submit" class="btn-register">Зарегистрироваться</button>
+        </form>
+        
+        <div class="login-link">
+            Уже есть аккаунт? <a href="/login.html">Войти</a>
+        </div>
+        
+        <div class="back-link">
+            <a href="/">← На главную</a>
+        </div>
+    </div>
+    
+    <script src="/js/theme.js"></script>
+    <script src="/js/register.js"></script>
+</body>
+</html>

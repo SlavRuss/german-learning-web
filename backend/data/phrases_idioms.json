@@ -1,0 +1,79 @@
+{
+  "idioms": [
+    {
+      "german": "Das ist nicht mein Bier.",
+      "translation": "Это не моё пиво.",
+      "meaning": "Это не моё дело / меня не касается"
+    },
+    {
+      "german": "Ich verstehe nur Bahnhof.",
+      "translation": "Я понимаю только вокзал.",
+      "meaning": "Ничего не понимаю"
+    },
+    {
+      "german": "Da steppt der Bär.",
+      "translation": "Там танцует медведь.",
+      "meaning": "Будет весело / шумная вечеринка"
+    },
+    {
+      "german": "Die Daumen drücken.",
+      "translation": "Жать большие пальцы.",
+      "meaning": "Держать кулачки за кого-то"
+    },
+    {
+      "german": "Tomaten auf den Augen haben.",
+      "translation": "Иметь помидоры на глазах.",
+      "meaning": "Не замечать очевидного"
+    },
+    {
+      "german": "Eine Extrawurst haben.",
+      "translation": "Иметь дополнительную колбасу.",
+      "meaning": "Получать особое отношение"
+    },
+    {
+      "german": "Schwein haben.",
+      "translation": "Иметь свинью.",
+      "meaning": "Повезти / удача"
+    },
+    {
+      "german": "Alles im grünen Bereich.",
+      "translation": "Всё в зелёной зоне.",
+      "meaning": "Всё в порядке"
+    },
+    {
+      "german": "Die Kirche im Dorf lassen.",
+      "translation": "Оставить церковь в деревне.",
+      "meaning": "Не преувеличивать"
+    },
+    {
+      "german": "Den Nagel auf den Kopf treffen.",
+      "translation": "Попасть гвоздём в голову.",
+      "meaning": "Попасть в точку"
+    },
+    {
+      "german": "Jemandem auf den Wecker gehen.",
+      "translation": "Ходить кому-то по будильнику.",
+      "meaning": "Надоедать кому-то"
+    },
+    {
+      "german": "Die Nase voll haben.",
+      "translation": "Иметь полный нос.",
+      "meaning": "Сыт по горло"
+    },
+    {
+      "german": "Um den heißen Brei herumreden.",
+      "translation": "Говорить вокруг горячей каши.",
+      "meaning": "Ходить вокруг да около"
+    },
+    {
+      "german": "Ins Fettnäpfchen treten.",
+      "translation": "Наступить в маслёнку.",
+      "meaning": "Сказать/сделать что-то неловкое"
+    },
+    {
+      "german": "Die Fliege machen.",
+      "translation": "Сделать муху.",
+      "meaning": "Уйти, сбежать"
+    }
+  ]
+}

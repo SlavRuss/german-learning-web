@@ -1,0 +1,32 @@
+{
+  "sentences": [
+    { "german": "Guten Morgen!", "translation": "Доброе утро!" },
+    { "german": "Guten Tag!", "translation": "Добрый день!" },
+    { "german": "Guten Abend!", "translation": "Добрый вечер!" },
+    { "german": "Gute Nacht!", "translation": "Спокойной ночи!" },
+    { "german": "Hallo!", "translation": "Привет!" },
+    { "german": "Auf Wiedersehen!", "translation": "До свидания!" },
+    { "german": "Tschüss!", "translation": "Пока!" },
+    { "german": "Danke!", "translation": "Спасибо!" },
+    { "german": "Danke schön!", "translation": "Большое спасибо!" },
+    { "german": "Vielen Dank!", "translation": "Огромное спасибо!" },
+    { "german": "Bitte!", "translation": "Пожалуйста!" },
+    { "german": "Bitte schön!", "translation": "Пожалуйста!" },
+    { "german": "Entschuldigung!", "translation": "Извините!" },
+    { "german": "Es tut mir leid.", "translation": "Мне жаль / Простите." },
+    { "german": "Wie geht's?", "translation": "Как дела?" },
+    { "german": "Mir geht's gut.", "translation": "У меня всё хорошо" },
+    { "german": "Und dir?", "translation": "А у тебя?" },
+    { "german": "Ich heiße...", "translation": "Меня зовут..." },
+    { "german": "Wie heißt du?", "translation": "Как тебя зовут?" },
+    { "german": "Woher kommst du?", "translation": "Откуда ты?" },
+    { "german": "Ich komme aus...", "translation": "Я из..." },
+    { "german": "Wo ist die Toilette?", "translation": "Где туалет?" },
+    { "german": "Ich verstehe nicht.", "translation": "Я не понимаю" },
+    { "german": "Können Sie mir helfen?", "translation": "Вы можете мне помочь?" },
+    { "german": "Was kostet das?", "translation": "Сколько это стоит?" },
+    { "german": "Ich hätte gern...", "translation": "Я хотел бы..." },
+    { "german": "Prost!", "translation": "За здоровье!" },
+    { "german": "Zum Wohl!", "translation": "Будьте здоровы!" }
+  ]
+}

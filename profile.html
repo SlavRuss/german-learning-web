@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Профиль - Deutscher Freund</title>
+    <link rel="stylesheet" href="/css/profile.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <h1>🇩🇪 Deutscher Freund</h1>
+            </div>
+            <div class="user-info">
+                <span class="user-name" id="username"></span>
+                <button class="settings-btn" id="openSettingsBtn">⚙️ Настройки</button>
+                <button onclick="logout()" class="btn btn-secondary">Выйти</button>
+            </div>
+        </header>
+        
+        <div class="dashboard">
+            <div class="card">
+                <h3>📊 Прогресс обучения</h3>
+                <div class="stat">
+                    <span class="stat-label">Уровень</span>
+                    <span class="stat-value" id="level">A1</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-label">Текущий день</span>
+                    <span class="stat-value" id="currentDay">1</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-label">Выполнено заданий</span>
+                    <span class="stat-value" id="completedTasks">0</span>
+                </div>
+                <div class="progress-container">
+                    <div class="progress-percent" id="progressPercent">0%</div>
+                    <div class="progress-bar-wrapper">
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="progressFill"></div>
+                        </div>
+                    </div>
+                </div>
+                <button class="start-lesson-btn" id="startLessonBtn">🔥 Начать последний урок</button>
+                <button class="all-lessons-btn" id="allLessonsBtn">⏰ Все уроки (60 дней)</button>
+            </div>
+            
+            <div class="card">
+                <h3>📚 Дополнительное образование</h3>
+                <button class="dictionary-btn" id="dictionaryBtn">📖 Словари</button>
+                <button class="daily-word-btn" id="dailyWordBtn">✨ Ежедневное слово</button>
+                <button class="translator-btn" id="translatorBtn">🌐 Переводчик</button>
+                <button class="phrases-btn" id="phrasesBtn">💬 Предложения</button>
+                <button class="blitz-btn hidden" id="blitzBtn">⚡ Blitz уровень</button>
+                <button class="adult-btn hidden" id="adultBtn">🔞 18+ контент</button>
+            </div>
+        </div>
+    </div>
+    
+    <div id="settingsModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <div class="modal-header-left">
+                    <h2>⚙️ Настройки пользователя</h2>
+                    <button class="modal-support-btn" id="modalSupportBtn">💝 Поддержать проект</button>
+                </div>
+                <span class="close-modal" id="closeSettingsBtn">&times;</span>
+            </div>
+            <div class="checkbox-group">
+                <input type="checkbox" id="settingsDarkMode">
+                <label>🌙 Тёмная тема</label>
+            </div>
+            <div class="settings-group">
+                <label>Имя пользователя</label>
+                <input type="text" id="settingsUsername">
+            </div>
+            <div class="settings-group">
+                <label>Уровень сложности</label>
+                <select id="settingsLevel">
+                    <option value="A1">A1 - Начинающий</option>
+                    <option value="A2">A2 - Базовый</option>
+                    <option value="B1">B1 - Средний</option>
+                    <option value="B2">B2 - Выше среднего</option>
+                    <option value="C1">C1 - Продвинутый</option>
+                </select>
+            </div>
+            <div class="checkbox-group">
+                <input type="checkbox" id="settingsDailyWords">
+                <label>Включить ежедневные слова</label>
+            </div>
+            <div class="checkbox-group">
+                <input type="checkbox" id="settingsTranslator">
+                <label>Включить переводчик</label>
+            </div>
+            <div class="checkbox-group">
+                <input type="checkbox" id="settingsBlitz">
+                <label>Включить Blitz уровень</label>
+            </div>
+            <div class="checkbox-group">
+                <input type="checkbox" id="settingsAdult">
+                <label>🔞 18+ контент (ненормативная лексика)</label>
+            </div>
+            <div class="action-buttons">
+                <button onclick="saveSettings()" class="btn btn-primary">Сохранить</button>
+                <button onclick="loadProfile()" class="btn btn-secondary">Обновить</button>
+            </div>
+        </div>
+    </div>
+    
+    <div id="supportModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>💝 Поддержать проект</h2>
+                <span class="close-modal" id="closeSupportBtn">&times;</span>
+            </div>
+            <div class="support-row">
+                <span class="support-label">🏦 Банк:</span>
+                <span class="support-value">СберБанк</span>
+            </div>
+            <div class="support-row">
+                <span class="support-label">💳 Номер карты:</span>
+                <span class="support-value" id="cardNumber">4279 3806 4926 5735</span>
+                <button class="copy-btn-small" onclick="copyToClipboard('4279 3806 4926 5735', 'Номер карты скопирован')">📋 Копировать</button>
+            </div>
+            <div class="support-row">
+                <span class="support-label">📱 Номер телефона:</span>
+                <span class="support-value" id="phoneNumber">+7 994 107 06 07</span>
+                <button class="copy-btn-small" onclick="copyToClipboard('+7 994 107 06 07', 'Номер телефона скопирован')">📋 Копировать</button>
+            </div>
+            <div class="support-note">
+                💐 Спасибо за поддержку! Каждый ваш вклад помогает развивать проект и создавать новый контент.
+            </div>
+        </div>
+    </div>
+    
+    <div id="confirmModal" class="confirm-modal">
+        <div class="confirm-modal-content">
+            <h3>🔞 Предупреждение</h3>
+            <p>Раздел содержит нецензурную лексику и предназначен только для взрослых пользователей (18+). Вы подтверждаете, что вам есть 18 лет?</p>
+            <div class="confirm-buttons">
+                <button class="confirm-yes" id="confirmYes">Да, мне есть 18</button>
+                <button class="confirm-no" id="confirmNo">Отмена</button>
+            </div>
+        </div>
+    </div>
+    
+    <div id="message" class="message"></div>
+    
+    <script src="/js/theme.js"></script>
+    <script src="/js/profile.js"></script>
+</body>
+</html>

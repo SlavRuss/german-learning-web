@@ -1,0 +1,1 @@
+from backend.routers import auth, lessons, words, adult, phrases, ai_lessons, translator, blitz

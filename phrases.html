@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Предложения - Deutscher Freund</title>
+    <link rel="stylesheet" href="/css/phrases.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <h1>🇩🇪 Deutscher Freund</h1>
+            </div>
+            <a href="/profile.html" class="back-btn">← Назад</a>
+        </header>
+        
+        <h2>💬 Сборник выражений</h2>
+        
+        <div class="phrases-buttons">
+            <button class="phrase-btn" id="sentencesBtn">
+                <span>📝 Словарь предложений</span>
+                <span>▼</span>
+            </button>
+            <div id="sentencesWrapper" class="content-wrapper">
+                <div class="content-header">
+                    <span>📋 Все предложения</span>
+                </div>
+                <div id="sentencesList" class="content-list">
+                    <div class="loading">Загрузка...</div>
+                </div>
+            </div>
+            
+            <button class="phrase-btn" id="idiomsBtn">
+                <span>🔤 Устойчивые выражения и пословицы</span>
+                <span>▼</span>
+            </button>
+            <div id="idiomsWrapper" class="content-wrapper">
+                <div class="content-header">
+                    <span>📋 Все выражения</span>
+                </div>
+                <div id="idiomsList" class="content-list">
+                    <div class="loading">Загрузка...</div>
+                </div>
+            </div>
+            
+            <button class="phrase-btn" id="poemsBtn">
+                <span>🎵 Стихи и песни</span>
+                <span>▼</span>
+            </button>
+            <div id="poemsWrapper" class="content-wrapper">
+                <div class="content-header">
+                    <span>📋 Все стихи и песни</span>
+                </div>
+                <div id="poemsList" class="content-list">
+                    <div class="loading">Загрузка...</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="/js/theme.js"></script>
+    <script src="/js/phrases.js"></script>
+</body>
+</html>

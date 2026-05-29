@@ -1,0 +1,54 @@
+{
+  "sentences": [
+    {
+      "german": "Du bist so ein Arschloch!",
+      "translation": "Ты такой мудак!",
+      "russianAnalog": "Ты ёбаный уёбок!"
+    },
+    {
+      "german": "Fick dich, Alter!",
+      "translation": "Пошёл нахуй, приятель!",
+      "russianAnalog": "Иди нахуй, старый пень!"
+    },
+    {
+      "german": "Halt endlich die Fresse!",
+      "translation": "Да заткнись ты уже!",
+      "russianAnalog": "Завали ебало, заебал!"
+    },
+    {
+      "german": "Das ist doch alles Scheiße!",
+      "translation": "Это всё дерьмо!",
+      "russianAnalog": "Это всё пиздец какое говно!"
+    },
+    {
+      "german": "Verpiss dich von hier!",
+      "translation": "Проваливай отсюда!",
+      "russianAnalog": "Съебись отсюда нахуй!"
+    },
+    {
+      "german": "Was willst du, du Wichser?",
+      "translation": "Чего тебе надо, мудила?",
+      "russianAnalog": "Ты чё уёбок, приебался?"
+    },
+    {
+      "german": "Leck mich am Arsch!",
+      "translation": "Поцелуй меня в задницу!",
+      "russianAnalog": "Пошёл нахуй, ебан!"
+    },
+    {
+      "german": "Mensch, verdammte Scheiße!",
+      "translation": "Боже, чёртово дерьмо!",
+      "russianAnalog": "Ёбаный в рот, блядь!"
+    },
+    {
+      "german": "Du bist so ein blöder Idiot!",
+      "translation": "Ты такой тупой идиот!",
+      "russianAnalog": "Ты дебил ебучий, ёбаный рот!"
+    },
+    {
+      "german": "Halt's Maul, du Hurensohn!",
+      "translation": "Заткнись, сукин сын!",
+      "russianAnalog": "Рот закрой, петух ебучий!"
+    }
+  ]
+}

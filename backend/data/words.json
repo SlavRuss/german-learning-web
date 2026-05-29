@@ -1,0 +1,556 @@
+{
+  "words": [
+    {
+      "german": "Haus",
+      "transcription": "[хаус]",
+      "translation": "дом",
+      "example": "Das Haus ist groß. (Дом большой.)",
+      "level": "A1",
+      "type": "существительное"
+    },
+    {
+      "german": "Buch",
+      "transcription": "[бух]",
+      "translation": "книга",
+      "example": "Ich lese ein Buch. (Я читаю книгу.)",
+      "level": "A1",
+      "type": "существительное"
+    },
+    {
+      "german": "Freund",
+      "transcription": "[фройнд]",
+      "translation": "друг",
+      "example": "Mein Freund kommt heute. (Мой друг приходит сегодня.)",
+      "level": "A1",
+      "type": "существительное"
+    },
+    {
+      "german": "Tisch",
+      "transcription": "[тиш]",
+      "translation": "стол",
+      "example": "Der Tisch ist braun. (Стол коричневый.)",
+      "level": "A1",
+      "type": "существительное"
+    },
+    {
+      "german": "Stuhl",
+      "transcription": "[штуль]",
+      "translation": "стул",
+      "example": "Der Stuhl ist bequem. (Стул удобный.)",
+      "level": "A1",
+      "type": "существительное"
+    },
+    {
+      "german": "Fenster",
+      "transcription": "[фенстер]",
+      "translation": "окно",
+      "example": "Das Fenster ist offen. (Окно открыто.)",
+      "level": "A1",
+      "type": "существительное"
+    },
+    {
+      "german": "Tür",
+      "transcription": "[тюр]",
+      "translation": "дверь",
+      "example": "Die Tür ist zu. (Дверь закрыта.)",
+      "level": "A1",
+      "type": "существительное"
+    },
+    {
+      "german": "Auto",
+      "transcription": "[ауто]",
+      "translation": "машина",
+      "example": "Das Auto ist rot. (Машина красная.)",
+      "level": "A1",
+      "type": "существительное"
+    },
+    {
+      "german": "Hund",
+      "transcription": "[хунт]",
+      "translation": "собака",
+      "example": "Der Hund bellt. (Собака лает.)",
+      "level": "A1",
+      "type": "существительное"
+    },
+    {
+      "german": "Katze",
+      "transcription": "[каце]",
+      "translation": "кошка",
+      "example": "Die Katze schläft. (Кошка спит.)",
+      "level": "A1",
+      "type": "существительное"
+    },
+    {
+      "german": "Wasser",
+      "transcription": "[вассер]",
+      "translation": "вода",
+      "example": "Das Wasser ist kalt. (Вода холодная.)",
+      "level": "A1",
+      "type": "существительное"
+    },
+    {
+      "german": "Brot",
+      "transcription": "[брот]",
+      "translation": "хлеб",
+      "example": "Ich esse Brot. (Я ем хлеб.)",
+      "level": "A1",
+      "type": "существительное"
+    },
+    {
+      "german": "Milch",
+      "transcription": "[мильх]",
+      "translation": "молоко",
+      "example": "Die Milch ist weiß. (Молоко белое.)",
+      "level": "A1",
+      "type": "существительное"
+    },
+    {
+      "german": "Apfel",
+      "transcription": "[апфель]",
+      "translation": "яблоко",
+      "example": "Der Apfel ist rot. (Яблоко красное.)",
+      "level": "A1",
+      "type": "существительное"
+    },
+    {
+      "german": "Tag",
+      "transcription": "[так]",
+      "translation": "день",
+      "example": "Guten Tag! (Добрый день!)",
+      "level": "A1",
+      "type": "существительное"
+    },
+    {
+      "german": "Nacht",
+      "transcription": "[нахт]",
+      "translation": "ночь",
+      "example": "Gute Nacht! (Спокойной ночи!)",
+      "level": "A1",
+      "type": "существительное"
+    },
+    {
+      "german": "essen",
+      "transcription": "[эссен]",
+      "translation": "есть, кушать",
+      "example": "Wir essen zusammen. (Мы едим вместе.)",
+      "level": "A1",
+      "type": "глагол"
+    },
+    {
+      "german": "trinken",
+      "transcription": "[тринкен]",
+      "translation": "пить",
+      "example": "Ich trinke Wasser. (Я пью воду.)",
+      "level": "A1",
+      "type": "глагол"
+    },
+    {
+      "german": "machen",
+      "transcription": "[махен]",
+      "translation": "делать",
+      "example": "Was machst du? (Что ты делаешь?)",
+      "level": "A1",
+      "type": "глагол"
+    },
+    {
+      "german": "gehen",
+      "transcription": "[геэн]",
+      "translation": "идти, ходить",
+      "example": "Ich gehe nach Hause. (Я иду домой.)",
+      "level": "A1",
+      "type": "глагол"
+    },
+    {
+      "german": "kommen",
+      "transcription": "[коммен]",
+      "translation": "приходить",
+      "example": "Er kommt morgen. (Он приходит завтра.)",
+      "level": "A1",
+      "type": "глагол"
+    },
+    {
+      "german": "sehen",
+      "transcription": "[зеэн]",
+      "translation": "видеть",
+      "example": "Ich sehe die Sonne. (Я вижу солнце.)",
+      "level": "A1",
+      "type": "глагол"
+    },
+    {
+      "german": "hören",
+      "transcription": "[хёрэн]",
+      "translation": "слышать",
+      "example": "Ich höre Musik. (Я слушаю музыку.)",
+      "level": "A1",
+      "type": "глагол"
+    },
+    {
+      "german": "sprechen",
+      "transcription": "[шпрэхэн]",
+      "translation": "говорить",
+      "example": "Ich spreche Deutsch. (Я говорю по-немецки.)",
+      "level": "A1",
+      "type": "глагол"
+    },
+    {
+      "german": "lernen",
+      "transcription": "[лэрнэн]",
+      "translation": "учить, учиться",
+      "example": "Ich lerne Deutsch. (Я учу немецкий.)",
+      "level": "A1",
+      "type": "глагол"
+    },
+    {
+      "german": "arbeiten",
+      "transcription": "[арбайтен]",
+      "translation": "работать",
+      "example": "Ich arbeite im Büro. (Я работаю в офисе.)",
+      "level": "A1",
+      "type": "глагол"
+    },
+    {
+      "german": "schlafen",
+      "transcription": "[шлафен]",
+      "translation": "спать",
+      "example": "Das Kind schläft. (Ребенок спит.)",
+      "level": "A1",
+      "type": "глагол"
+    },
+    {
+      "german": "spielen",
+      "transcription": "[шпилен]",
+      "translation": "играть",
+      "example": "Die Kinder spielen. (Дети играют.)",
+      "level": "A1",
+      "type": "глагол"
+    },
+    {
+      "german": "helfen",
+      "transcription": "[хельфен]",
+      "translation": "помогать",
+      "example": "Kannst du mir helfen? (Ты можешь мне помочь?)",
+      "level": "A1",
+      "type": "глагол"
+    },
+    {
+      "german": "wohnen",
+      "transcription": "[вонэн]",
+      "translation": "жить (проживать)",
+      "example": "Ich wohne in Berlin. (Я живу в Берлине.)",
+      "level": "A1",
+      "type": "глагол"
+    },
+    {
+      "german": "schön",
+      "transcription": "[шён]",
+      "translation": "красивый, прекрасный",
+      "example": "Das ist schön! (Это прекрасно!)",
+      "level": "A1",
+      "type": "прилагательное"
+    },
+    {
+      "german": "groß",
+      "transcription": "[грос]",
+      "translation": "большой",
+      "example": "Das Haus ist groß. (Дом большой.)",
+      "level": "A1",
+      "type": "прилагательное"
+    },
+    {
+      "german": "klein",
+      "transcription": "[клайн]",
+      "translation": "маленький",
+      "example": "Die Katze ist klein. (Кошка маленькая.)",
+      "level": "A1",
+      "type": "прилагательное"
+    },
+    {
+      "german": "gut",
+      "transcription": "[гут]",
+      "translation": "хороший",
+      "example": "Das ist gut. (Это хорошо.)",
+      "level": "A1",
+      "type": "прилагательное"
+    },
+    {
+      "german": "schlecht",
+      "transcription": "[шлехт]",
+      "translation": "плохой",
+      "example": "Das Wetter ist schlecht. (Погода плохая.)",
+      "level": "A1",
+      "type": "прилагательное"
+    },
+    {
+      "german": "neu",
+      "transcription": "[ной]",
+      "translation": "новый",
+      "example": "Das ist ein neues Auto. (Это новая машина.)",
+      "level": "A1",
+      "type": "прилагательное"
+    },
+    {
+      "german": "alt",
+      "transcription": "[альт]",
+      "translation": "старый",
+      "example": "Das Haus ist alt. (Дом старый.)",
+      "level": "A1",
+      "type": "прилагательное"
+    },
+    {
+      "german": "jung",
+      "transcription": "[юнг]",
+      "translation": "молодой",
+      "example": "Sie ist jung. (Она молодая.)",
+      "level": "A1",
+      "type": "прилагательное"
+    },
+    {
+      "german": "glücklich",
+      "transcription": "[глюклих]",
+      "translation": "счастливый",
+      "example": "Ich bin glücklich. (Я счастлив.)",
+      "level": "A1",
+      "type": "прилагательное"
+    },
+    {
+      "german": "traurig",
+      "transcription": "[траурих]",
+      "translation": "грустный",
+      "example": "Er ist traurig. (Он грустный.)",
+      "level": "A1",
+      "type": "прилагательное"
+    },
+    {
+      "german": "ich",
+      "transcription": "[ихь]",
+      "translation": "я",
+      "example": "Ich lerne Deutsch. (Я учу немецкий.)",
+      "level": "A1",
+      "type": "местоимение"
+    },
+    {
+      "german": "du",
+      "transcription": "[ду]",
+      "translation": "ты",
+      "example": "Du bist mein Freund. (Ты мой друг.)",
+      "level": "A1",
+      "type": "местоимение"
+    },
+    {
+      "german": "er",
+      "transcription": "[эр]",
+      "translation": "он",
+      "example": "Er kommt aus Berlin. (Он из Берлина.)",
+      "level": "A1",
+      "type": "местоимение"
+    },
+    {
+      "german": "sie",
+      "transcription": "[зи]",
+      "translation": "она / они",
+      "example": "Sie ist schön. (Она красивая.)",
+      "level": "A1",
+      "type": "местоимение"
+    },
+    {
+      "german": "es",
+      "transcription": "[эс]",
+      "translation": "оно",
+      "example": "Es regnet. (Идет дождь.)",
+      "level": "A1",
+      "type": "местоимение"
+    },
+    {
+      "german": "wir",
+      "transcription": "[вир]",
+      "translation": "мы",
+      "example": "Wir lernen zusammen. (Мы учимся вместе.)",
+      "level": "A1",
+      "type": "местоимение"
+    },
+    {
+      "german": "ihr",
+      "transcription": "[ир]",
+      "translation": "вы (мн.ч.)",
+      "example": "Ihr seid willkommen. (Вы желанны.)",
+      "level": "A1",
+      "type": "местоимение"
+    },
+    {
+      "german": "und",
+      "transcription": "[унт]",
+      "translation": "и",
+      "example": "Ich und du. (Я и ты.)",
+      "level": "A1",
+      "type": "союз"
+    },
+    {
+      "german": "oder",
+      "transcription": "[одэр]",
+      "translation": "или",
+      "example": "Ja oder nein? (Да или нет?)",
+      "level": "A1",
+      "type": "союз"
+    },
+    {
+      "german": "aber",
+      "transcription": "[абэр]",
+      "translation": "но",
+      "example": "Ich mag Kaffee, aber ohne Zucker. (Я люблю кофе, но без сахара.)",
+      "level": "A1",
+      "type": "союз"
+    },
+    {
+      "german": "in",
+      "transcription": "[ин]",
+      "translation": "в",
+      "example": "Ich bin in der Schule. (Я в школе.)",
+      "level": "A1",
+      "type": "предлог"
+    },
+    {
+      "german": "auf",
+      "transcription": "[ауф]",
+      "translation": "на",
+      "example": "Das Buch liegt auf dem Tisch. (Книга лежит на столе.)",
+      "level": "A1",
+      "type": "предлог"
+    },
+    {
+      "german": "unter",
+      "transcription": "[унтэр]",
+      "translation": "под",
+      "example": "Die Katze ist unter dem Tisch. (Кошка под столом.)",
+      "level": "A1",
+      "type": "предлог"
+    },
+    {
+      "german": "über",
+      "transcription": "[юбэр]",
+      "translation": "над",
+      "example": "Die Lampe hängt über dem Tisch. (Лампа висит над столом.)",
+      "level": "A1",
+      "type": "предлог"
+    },
+    {
+      "german": "neben",
+      "transcription": "[нэбэн]",
+      "translation": "рядом с",
+      "example": "Ich sitze neben dir. (Я сижу рядом с тобой.)",
+      "level": "A1",
+      "type": "предлог"
+    },
+    {
+      "german": "zwischen",
+      "transcription": "[цвишэн]",
+      "translation": "между",
+      "example": "Der Tisch steht zwischen dem Sofa und dem Fenster. (Стол стоит между диваном и окном.)",
+      "level": "A1",
+      "type": "предлог"
+    },
+    {
+      "german": "mit",
+      "transcription": "[мит]",
+      "translation": "с",
+      "example": "Ich gehe mit dir. (Я иду с тобой.)",
+      "level": "A1",
+      "type": "предлог"
+    },
+    {
+      "german": "ohne",
+      "transcription": "[онэ]",
+      "translation": "без",
+      "example": "Ich trinke Kaffee ohne Zucker. (Я пью кофе без сахара.)",
+      "level": "A1",
+      "type": "предлог"
+    },
+    {
+      "german": "für",
+      "transcription": "[фюр]",
+      "translation": "для",
+      "example": "Das Geschenk ist für dich. (Подарок для тебя.)",
+      "level": "A1",
+      "type": "предлог"
+    },
+    {
+      "german": "gegen",
+      "transcription": "[гегэн]",
+      "translation": "против",
+      "example": "Ich bin gegen Krieg. (Я против войны.)",
+      "level": "A1",
+      "type": "предлог"
+    },
+    {
+      "german": "nach",
+      "transcription": "[нах]",
+      "translation": "после / в (направление)",
+      "example": "Nach dem Essen gehe ich nach Hause. (После еды я иду домой.)",
+      "level": "A1",
+      "type": "предлог"
+    },
+    {
+      "german": "vor",
+      "transcription": "[фор]",
+      "translation": "перед",
+      "example": "Vor dem Haus steht ein Baum. (Перед домом стоит дерево.)",
+      "level": "A1",
+      "type": "предлог"
+    },
+    {
+      "german": "hinter",
+      "transcription": "[хинтэр]",
+      "translation": "за, позади",
+      "example": "Die Sonne ist hinter den Wolken. (Солнце за облаками.)",
+      "level": "A1",
+      "type": "предлог"
+    },
+    {
+      "german": "durch",
+      "transcription": "[дурх]",
+      "translation": "через",
+      "example": "Wir gehen durch den Park. (Мы идем через парк.)",
+      "level": "A1",
+      "type": "предлог"
+    },
+    {
+      "german": "bis",
+      "transcription": "[бис]",
+      "translation": "до",
+      "example": "Bis morgen! (До завтра!)",
+      "level": "A1",
+      "type": "предлог"
+    },
+    {
+      "german": "sehr",
+      "transcription": "[зэр]",
+      "translation": "очень",
+      "example": "Ich liebe dich sehr. (Я очень люблю тебя.)",
+      "level": "A1",
+      "type": "наречие"
+    },
+    {
+      "german": "gern",
+      "transcription": "[гэрн]",
+      "translation": "с удовольствием",
+      "example": "Ich lerne gern Deutsch. (Я с удовольствием учу немецкий.)",
+      "level": "A1",
+      "type": "наречие"
+    },
+    {
+      "german": "schnell",
+      "transcription": "[шнэль]",
+      "translation": "быстро",
+      "example": "Das Auto fährt schnell. (Машина едет быстро.)",
+      "level": "A1",
+      "type": "наречие"
+    },
+    {
+      "german": "langsam",
+      "transcription": "[лангзам]",
+      "translation": "медленно",
+      "example": "Bitte sprich langsamer. (Пожалуйста, говори медленнее.)",
+      "level": "A1",
+      "type": "наречие"
+    }
+  ]
+}

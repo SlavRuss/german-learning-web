@@ -1,0 +1,39 @@
+/* frontend/css/electron_fixes.css */
+@media (prefers-color-scheme: dark) {
+    body {
+        background: linear-gradient(135deg, #1e1e2f 0%, #0f0f1a 100%);
+    }
+}
+
+.window-controls {
+    position: fixed;
+    top: 10px;
+    right: 10px;
+    z-index: 10000;
+    display: none;
+}
+
+.electron-mode .window-controls {
+    display: flex;
+    gap: 8px;
+}
+
+.window-btn {
+    width: 30px;
+    height: 30px;
+    border-radius: 6px;
+    border: none;
+    background: rgba(0,0,0,0.1);
+    cursor: pointer;
+    font-size: 14px;
+    transition: background 0.2s;
+}
+
+.window-btn:hover {
+    background: rgba(0,0,0,0.2);
+}
+
+.window-btn-close:hover {
+    background: #e74c3c;
+    color: white;
+}

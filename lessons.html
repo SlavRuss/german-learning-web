@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Все уроки - Deutscher Freund</title>
+    <link rel="stylesheet" href="/css/lessons.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <h1>🇩🇪 Deutscher Freund</h1>
+            </div>
+            <div class="stats">
+                <span class="stat-badge" id="levelBadge">A1</span>
+                <span class="stat-badge" id="completedBadge">Выполнено: 0</span>
+            </div>
+        </header>
+        
+        <div class="level-selector">
+            <button class="level-btn" data-level="A1">A1 - Начинающий</button>
+            <button class="level-btn" data-level="A2">A2 - Базовый</button>
+            <button class="level-btn" data-level="B1">B1 - Средний</button>
+            <button class="level-btn" data-level="B2">B2 - Выше среднего</button>
+            <button class="level-btn" data-level="C1">C1 - Продвинутый</button>
+        </div>
+        
+        <div class="lessons-header">
+            <h2>📚 Все уроки</h2>
+            <div class="progress-info" id="progressInfo">Загрузка...</div>
+        </div>
+        
+        <div id="lessonsGrid" class="lessons-grid">
+            <div class="loading">Загрузка уроков...</div>
+        </div>
+        
+        <div style="text-align: center;">
+            <button class="btn btn-secondary" onclick="window.location.href='/profile.html'">↩️ Вернуться в профиль</button>
+        </div>
+    </div>
+    
+    <div id="loadingOverlay" class="loading-overlay">
+        <div class="loading-spinner"></div>
+        <div class="loading-text" id="loadingText">Генерация урока...</div>
+    </div>
+    
+    <script src="/js/theme.js"></script>
+    <script src="/js/lessons.js"></script>
+</body>
+</html>

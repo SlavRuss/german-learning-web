@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Переводчик - Deutscher Freund</title>
+    <link rel="stylesheet" href="/css/translator.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <h1>🇩🇪 Deutscher Freund</h1>
+            </div>
+            <a href="/profile.html" class="back-btn">← Назад</a>
+        </header>
+        
+        <div class="translator-card">
+            <div class="language-selector">
+                <button class="lang-btn" id="autoLangBtn" data-lang="auto">🤖 Авто</button>
+                <button class="lang-btn" id="fromGermanBtn" data-lang="de">🇩🇪 Немецкий</button>
+                <button class="swap-btn" id="swapBtn">⇄</button>
+                <button class="lang-btn" id="toRussianBtn" data-lang="ru">🇷🇺 Русский</button>
+            </div>
+            
+            <textarea id="sourceText" placeholder="Введите текст для перевода..."></textarea>
+            
+            <button class="translate-btn" id="translateBtn">🌐 Перевести</button>
+            
+            <div class="result-container">
+                <div class="result-label">📖 Перевод:</div>
+                <div class="result-text" id="resultText">Здесь появится перевод...</div>
+                <button class="copy-btn" id="copyBtn" style="display: none;">📋 Копировать</button>
+            </div>
+        </div>
+        
+        <div class="history-section">
+            <div class="history-header" id="historyHeader">
+                <span class="history-title">📜 История переводов</span>
+                <div class="history-buttons">
+                    <button class="clear-history-btn" id="clearHistoryBtn">🗑️ Очистить</button>
+                    <span class="toggle-icon" id="toggleIcon">▼</span>
+                </div>
+            </div>
+            <div class="history-content" id="historyContent">
+                <div style="text-align: center; padding: 1rem; color: #7f8c8d;">Загрузка истории...</div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="/js/theme.js"></script>
+    <script src="/js/translator.js"></script>
+</body>
+</html>

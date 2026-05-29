@@ -1,0 +1,60 @@
+{
+  "day": 1,
+  "level": "A1",
+  "title": "Немецкий язык A1 - День 1",
+  "tasks": [
+    {
+      "type": "multiple_choice",
+      "question": "Как переводится 'klein'?",
+      "options": [
+        "большой",
+        "маленький",
+        "высокий",
+        "низкий"
+      ],
+      "correct_answer": 1,
+      "explanation": "klein - маленький",
+      "id": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Как будет 'голубой' по-немецки?",
+      "options": [
+        "rot",
+        "gelb",
+        "blau",
+        "grün"
+      ],
+      "correct_answer": 2,
+      "explanation": "blau - голубой, синий",
+      "id": 2
+    },
+    {
+      "type": "text_input",
+      "question": "Как будет 'ты' по-немецки?",
+      "correct_answer": "du",
+      "explanation": "du - ты",
+      "id": 3
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Как переводится 'schwarz'?",
+      "options": [
+        "белый",
+        "черный",
+        "серый",
+        "коричневый"
+      ],
+      "correct_answer": 1,
+      "explanation": "schwarz - черный",
+      "id": 4
+    },
+    {
+      "type": "text_input",
+      "question": "Как будет 'пока' по-немецки?",
+      "correct_answer": "Tschüss",
+      "explanation": "Tschüss - пока",
+      "id": 5
+    }
+  ]
+}

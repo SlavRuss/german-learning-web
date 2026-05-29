@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Словари - Deutscher Freund</title>
+    <link rel="stylesheet" href="/css/dictionary.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <h1>🇩🇪 Deutscher Freund</h1>
+            </div>
+            <a href="/profile.html" class="back-btn">← Назад</a>
+        </header>
+        
+        <h2>📚 Словари</h2>
+        
+        <div class="dictionary-buttons">
+            <button class="dict-btn" id="alphabetBtn">
+                <span>🔤 Букварь (Немецкий алфавит)</span>
+                <span>→</span>
+            </button>
+            
+            <button class="dict-btn" id="wordsBtn">
+                <span>📖 Слова</span>
+                <span id="wordsArrow">▼</span>
+            </button>
+            <div id="wordsSubmenu" class="submenu">
+                <button class="submenu-btn" data-type="noun">📚 Существительные</button>
+                <button class="submenu-btn" data-type="adverb">⏱️ Наречия</button>
+                <button class="submenu-btn" data-type="adjective">🎨 Прилагательные</button>
+                <button class="submenu-btn" data-type="verb">⚡ Глаголы</button>
+                <button class="submenu-btn" data-type="pronoun">👤 Местоимения</button>
+                <button class="submenu-btn" data-type="preposition">📍 Предлоги</button>
+                <button class="submenu-btn" data-type="conjunction">🔗 Союзы</button>
+                <button class="submenu-btn" data-type="particle">🔗 Частицы</button>
+            </div>
+        </div>
+        
+        <div id="wordListContainer" class="word-list"></div>
+    </div>
+    
+    <script src="/js/theme.js"></script>
+    <script src="/js/dictionary.js"></script>
+</body>
+</html>
